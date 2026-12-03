@@ -40,6 +40,7 @@
 | 01 | [📝 Todo List App](https://github.com/RoomanAbbasi/todo-list-app) |
 | 02 | [🌤️ Weather App](https://github.com/RoomanAbbasi/weather-app) |
 | 03 | [🧮 Calculator](https://github.com/RoomanAbbasi/Calculator) |
+| 04 | [🧠 Quiz Game](https://github.com/RoomanAbbasi/quiz-game) |
 
 ---
 
