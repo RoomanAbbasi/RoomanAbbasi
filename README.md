@@ -15,7 +15,7 @@
 
 - 🎓 BS Software Engineering student (Data Analytics major) at IoBM, Karachi
 - 📊 Experience in data analytics, supply chain reporting and Shopify store management
-- 🛒 Currently working on Amazon account management as a Marketplace Operations Intern
+- 🛒 Completed a 6-month Marketplace Operations internship on an Amazon account management team (Jul – Dec 2026)
 - 🔨 Building a small project every week to keep improving
 
 ---
